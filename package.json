@@ -1,0 +1,15 @@
+{
+  "name": "webmcp-sample",
+  "version": "0.1.0",
+  "description": "Sample WebMCP server demonstrating web search and page extraction tools",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "start:webapp": "node src/webapp.mjs",
+    "demo:e2e": "node scripts/e2e-demo.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
